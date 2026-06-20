@@ -1,0 +1,10 @@
+export { apiClient } from './apiClient';
+export { authService } from './authService';
+export { studentService } from './studentService';
+export { teacherService } from './teacherService';
+export { parentService } from './parentService';
+export { attendanceService } from './attendanceService';
+export { examinationService } from './examinationService';
+export { markService } from './markService';
+export { feeService } from './feeService';
+export { reportService } from './reportService';

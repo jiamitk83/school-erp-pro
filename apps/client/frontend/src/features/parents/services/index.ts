@@ -1,0 +1,1 @@
+export { getParents, getParent, createParent, updateParent, deleteParent, type Parent, type ParentsResponse } from './parentService';

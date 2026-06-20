@@ -1,0 +1,1 @@
+export { useParents, useParent } from './useParent';

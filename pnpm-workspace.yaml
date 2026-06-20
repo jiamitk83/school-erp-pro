@@ -1,0 +1,6 @@
+packages:
+  - "apps/client/frontend"
+  - "apps/server/api"
+  - "packages/shared"
+allowBuilds:
+  esbuild: false

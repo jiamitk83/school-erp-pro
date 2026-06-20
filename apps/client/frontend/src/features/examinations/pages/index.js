@@ -1,0 +1,1 @@
+export { ExaminationListPage } from './ExaminationListPage';

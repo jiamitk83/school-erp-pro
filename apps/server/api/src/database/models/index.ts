@@ -1,0 +1,15 @@
+export { User, IUser } from './User';
+export { Student, IStudent } from './Student';
+export { Teacher, ITeacher } from './Teacher';
+export { Parent, IParent } from './Parent';
+export { Class, IClass } from './Class';
+export { Section, ISection } from './Section';
+export { Subject, ISubject } from './Subject';
+export { AcademicYear, IAcademicYear } from './AcademicYear';
+export { Attendance, IAttendance } from './Attendance';
+export { Examination, IExamination } from './Examination';
+export { Mark, IMark } from './Mark';
+export { Fee, IFee } from './Fee';
+export { FeePayment, IFeePayment } from './FeePayment';
+export { AuditLog, IAuditLog } from './AuditLog';
+export { School, ISchool } from './School';

@@ -1,0 +1,1 @@
+export { useTeachers, useTeacher } from './useTeacher';

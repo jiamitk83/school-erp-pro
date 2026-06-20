@@ -1,0 +1,16 @@
+{
+  "name": "school-erp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "echo 'Install complete'",
+    "dev": "pnpm --filter @school-erp/frontend dev",
+    "build": "pnpm --filter @school-erp/backend build && pnpm --filter @school-erp/frontend build",
+    "start": "pnpm --filter @school-erp/backend start",
+    "lint": "pnpm --filter @school-erp/backend lint && pnpm --filter @school-erp/frontend lint"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
